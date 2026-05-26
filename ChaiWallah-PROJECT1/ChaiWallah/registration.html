@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tea Seller Registration</title>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #f3f3f3;
+        }
+
+        .registration-container {
+            width: 400px;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #4CAF50;
+            margin-bottom: 20px;
+        }
+
+        label {
+            font-weight: bold;
+            color: #333;
+            margin-top: 10px;
+            display: block;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="number"],
+        textarea,
+        input[type="file"],
+        select {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        input[type="file"] {
+            padding: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #4CAF50;
+            border: none;
+            color: white;
+            font-weight: bold;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+
+        .note {
+            font-size: 0.9em;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="registration-container">
+        <h2>Tea Seller Registration</h2>
+        <form>
+            <!-- Seller Details -->
+            <label for="seller-name">Full Name</label>
+            <input type="text" id="seller-name" name="seller_name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="contact">Contact Number</label>
+            <input type="number" id="contact" name="contact" required>
+
+            <!-- Location Details -->
+            <label for="location">Location of Cafe/Tea Stall</label>
+            <input type="text" id="location" name="location" required>
+
+            <!-- Menu Upload -->
+            <label for="menu-upload">Upload Menu (PDF, JPEG, PNG)</label>
+            <input type="file" id="menu-upload" name="menu_upload" accept=".pdf, .jpg, .jpeg, .png">
+
+            <!-- Tea Varieties -->
+            <label for="specialties">Specialties</label>
+            <textarea id="specialties" name="specialties" rows="3" placeholder="E.g., Masala Chai, Ginger Tea, Cardamom Tea" required></textarea>
+
+            <!-- Opening Hours -->
+            <label for="opening-hours">Opening Hours</label>
+            <select id="opening-hours" name="opening_hours">
+                <option value="6am - 10pm">6am - 10pm</option>
+                <option value="6am - 12pm">6am - 12pm</option>
+                <option value="12pm - 10pm">12pm - 10pm</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <!-- Special Offers -->
+            <label for="offers">Any Special Offers?</label>
+            <input type="text" id="offers" name="offers" placeholder="E.g., Buy 1 Get 1 Free">
+
+            <!-- Submit Button -->
+            <button type="submit">Register Now</button>
+
+            <!-- Footer Note -->
+            <p class="note">We respect your privacy and will not share your information.</p>
+        </form>
+    </div>
+</body>
+</html>

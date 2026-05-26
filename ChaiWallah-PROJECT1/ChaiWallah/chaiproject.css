@@ -1,0 +1,1396 @@
+*{
+    margin:0;
+    padding:0;
+    border:border-box;
+}
+
+.navbar{
+    height:70px;
+    background-color:black;
+    display:flex;
+}
+
+.border{
+    border:2px solid transparent;
+}
+
+.border:hover{
+    border:2px solid white;
+}
+
+
+.nav-logo{
+    background-image:url("/logo-kulhad-real.webp.PNG");
+    height:200px;
+    width:200px;
+    background-size:cover;
+    border:2px solid black;
+}
+/* 2nd part of navbar */
+.nav-home{
+    height:60px;
+}
+.add-icon{
+    height:20px;
+    margin:20px 10px 20px 10px;
+    justify-content:center;
+    display:flex;
+}
+/* 
+a:link{
+    color:white;
+    text-decoration:none;
+}
+
+a:hover{
+    color:aqua;
+}
+
+a:visited{
+    color:pink;
+} */
+
+.material-icons{
+    color:white;
+}
+
+/* box2 */
+#text-first{
+    color:#CCCCCC;
+    font-size:0.85rem;
+    font-style:arial;
+    margin-top:10px;
+}
+
+.add-loc{
+    
+    align-items: center;
+    color:#ffffff;
+}
+
+#text-sec{
+    color:#ffffff;
+    padding-left:2px;
+    font-size:1rem;
+}
+
+
+/* box3  */
+.nav-search{
+    height:40px;
+    width:600px;
+    display:flex;
+    justify-content: space-evenly;
+}
+.search-select{
+    margin-top:20px;
+    margin-left:5px;
+    border:2px solid transparent;
+    border-top-left-radius:5px;
+    border-bottom-left-radius:5px;
+    width:50px;
+}
+.input{
+    margin-top:20px;
+    width:100%;
+}
+.search-icon{
+    margin-top:20px;
+    width:40px;
+    border:2px solid transparent;
+    border-top-right-radius:5px;
+    border-bottom-right-radius:5px;
+    padding-left:9px;
+    background-color:rgb(241, 122, 37);
+}
+
+/* box4 */
+.nav-login{
+    padding-left:5px;
+}
+#login{
+    color:white;
+    font-size:0.85rem;
+    font-style:arial;
+    margin-top:10px;
+    margin-left:5px;
+}
+
+#login-button{
+    background-color:rgb(241, 122, 37);
+    color:white;
+    margin-left:15px;
+    margin-right:15px;
+}
+
+/* box5 */
+.nav-seller{
+    height:70px;
+    width:100px;
+    margin-left:15px;
+    padding-top:15px;
+}
+
+.seller-text{
+    height:20px;
+    width:100%;
+}
+
+#seller-button{
+    background-color: rgb(241, 122, 37);
+    color:white;
+}
+
+.seller-reg{
+    text-decoration:none;
+    color:white;
+}
+
+/* box 6 */
+.nav-flag{
+    height:25px;
+    width:35px;
+
+}
+
+.flag{
+    height:25px;
+    width:100%;
+    background-image:url("Flag_of_India.png");
+    background-size:cover;
+    margin-top:20px;
+    margin-left:15px;
+}
+/* box 7 */
+.nav-lang{
+    height:70px;
+    padding-top:22px;
+    margin-left:25px;
+}
+
+.lang-select{
+    background-color: rgb(241, 122, 37);
+    color:white;
+}
+
+/* box 8 */
+.nav-cart{
+    height:70px;
+    width:95px;
+    color:white;
+    display:flex;
+    align-items: center;
+    margin-left:15px;
+    padding-left:5px;
+}
+
+.cart-text{
+    margin-left:15px;
+}
+
+/* box 9 */
+.nav-user{
+    height:70px;
+    width:70px;
+}
+
+.user{
+    height:40px;
+    width:40px;
+    margin-top:15px;
+    margin-left:15px;
+    background-image: url("user-logo.png");
+    background-size: cover;
+}
+
+/* navbar 2 */
+.nav-2{
+    height:30px;
+    background-color:rgb(8, 7, 38);
+    display:flex;
+}
+
+
+.home{
+    margin-left:200px;
+    width:50px;
+    padding-top:3px;
+    padding-left:10px;
+}
+
+#home1{
+    color:white;
+    text-decoration:none;
+}
+
+.about{
+    width:50px;
+    padding-left:10px;
+    padding-top:3px;
+}
+
+#about1{
+    color:white;
+    text-decoration:none;
+}
+
+.customer{
+    width:100px;
+    padding-top:3px;
+    padding-left:10px;
+    padding-right:5px;
+}
+
+#care{
+    color:white;
+    text-decoration:none;
+}
+
+.deal{
+    width:100px;
+    padding:3px 0px 0px 10px;
+}
+
+#todays-deal{
+    color:white;
+    text-decoration:none;
+}
+
+.nearby{
+    width:120px;
+    padding:3px 0px 0px 10px;
+}
+
+#tea-stall{
+    color:white;
+    text-decoration:none;
+}
+
+.snacks{
+    width:50px;
+    padding:3px 2px 0px 5px;
+}
+
+#snack1{
+    color:white;
+    text-decoration:none;
+}
+
+.top-seller{
+    width:180px;
+    padding-left:10px;
+    padding-top:3px;
+}
+
+#top-rated{
+    color:white;
+    text-decoration:none;
+}
+/*Slideshow */
+
+  @keyframes slideShow {
+    0% { background-image: url('kulhad-chai1-real.jpg'); }
+    25% { background-image: url('kulhad-chai2.jpg'); }
+    50% { background-image: url('chaihojaye.png');}
+    75% { background-image: url('chai-3.jpg');}
+    100% { background-image: url('kulhad-chai1-real.jpg'); } /* Loops back to the first image */
+  }
+
+  .slideshow {
+    height: 700px; 
+    background-size:contain;
+    background-position: center;
+    animation: slideShow 18s infinite;
+    display:flex;
+    align-items:center;
+    justify-content:space-evenly;
+  }
+  
+
+/* new offer */
+.new-offer{
+    height:300px;
+    width:300px;
+    border:2px solid transparent;
+    border-radius:12px;
+    display:relative;
+    justify-content:center;
+    align-items:center;
+    background-color:lightgray;
+    
+}
+
+.new-offer:hover{
+    background-color:darkgray;
+    border:2px solid black;
+}
+
+.offer-pic{
+    height:200px;
+    width:200px;
+    background-image:url("offer.webp");
+    background-size:contain;
+    border:2px solid transparent;
+    border-radius:15px;
+    margin-left:50px;
+    margin-top:10px;
+}
+.offer-text{
+    height:30px;
+    width:100%;
+    background-color:transparent;
+    padding-top:10px;
+}
+
+.check1{
+    margin-top:10px;
+    display:flex;
+    justify-content: center;
+}
+
+#checknow{
+    background-color: darkgray;
+    color:black;
+}
+
+/* box2 stalls */
+.nearby-stalls{
+    height:300px;
+    width:300px;
+    border:2px solid transparent;
+    border-radius:8px;
+    display:relative;
+    background-color:lightgray;
+    justify-content:center;
+    align-items:center;
+}
+
+.nearby-stalls:hover{
+    background-color:darkgray;
+    border:2px solid black;
+}
+
+.stalls-text{
+    padding-top:10px;
+    height:30px;
+    width:100%;
+    background-color:transparent;
+}
+.stalls-pic{
+    height:200px;
+    width:200px;
+    background-color:white;
+    margin-left:50px;
+    margin-top:10px;
+    border:2px solid transparent;
+    border-radius:10px;
+    background-image:url("tea-stall.jpg");
+    background-size:cover;
+}
+
+/* box3 flavour */
+.new-flavour{
+    height:300px;
+    width:300px;
+    border:2px solid transparent;
+    border-radius:8px;
+    display:relative;
+    background-color:lightgray;
+}
+
+.new-flavour:hover{
+    background-color:darkgray;
+    border:2px solid black;
+}
+
+.flavour-text{
+    padding-top:10px;
+    height:30px;
+    width:100%;
+    background-color: transparent;
+}
+
+.flavour-pic{
+    height:200px;
+    width:200px;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:50px;
+    margin-top:10px;
+    background-image:url("tandoori-chai.jpg");
+    background-size:cover;
+}
+
+
+
+/* end of first view of page */
+
+.main-site{
+    height:1300px;
+    background-color:lightgray;
+}
+
+.nearby-shop{
+    height:300px;
+    background-color: rgb(241, 122, 37);
+    margin:30px 10px 30px 10px;
+    display:relative;
+}
+
+
+.shop-text{
+    height:30px;
+    width:100%;
+    padding-left:10px;
+    padding-top:10px;
+    color:white;
+    font-family:'Times New Roman', Times;
+}
+
+.shops{
+    height:200px;
+    width:100%;
+    display:flex;
+}
+
+.shop1:hover{
+    border:2px solid black;
+    background-color: lightgray;
+}
+
+.shop2:hover{
+    border:2px solid black;
+    background-color: lightgray;
+}
+
+.shop3:hover{
+    border:2px solid black;
+    background-color: lightgray;
+}
+
+.shop4:hover{
+    border:2px solid black;
+    background-color: lightgray;
+}
+
+.shop5:hover{
+    border:2px solid black;
+    background-color: lightgray;
+}
+
+.shop6:hover{
+    border:2px solid black;
+    background-color: lightgray;
+}
+/* shop1 */
+.shop1{
+    height:230px;
+    width:230px;
+    background-color:white;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:15px;
+    display:flex;
+    flex-direction:column;
+}
+
+.shop1-pic{
+    height:150px;
+    width:200px;
+    background-color:lightgray;
+    border:2px solid black;
+    border-radius:10px;
+    margin-left:12px;
+    margin-top:10px;
+    background-image:url("nagori-tea.avif");
+    background-size:cover;
+}
+
+.shop1-details{
+    margin-left:20px;
+    margin-top:6px;
+}
+
+button{
+    background-color:rgb(241, 122, 37);
+    color:white;
+}
+
+/* shop2 */
+.shop2{
+    height:230px;
+    width:230px;
+    background-color:white;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:15px;
+    display:flex;
+    flex-direction: column;
+}
+
+.shop2-pic{
+    height:150px;
+    width:200px;
+    background-color:lightgray;
+    border:2px solid black;
+    border-radius:10px;
+    margin-left:12px;
+    margin-top:10px;
+    background-image: url("irani-tea.jpg");
+    background-size:cover;
+}
+
+.shop2-details{
+    margin-left:20px;
+    margin-top:6px;
+}
+
+
+/* shop3 */
+.shop3{
+    height:230px;
+    width:230px;
+    background-color:white;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:15px;
+    display:flex;
+    flex-direction: column;
+}
+
+.shop3-pic{
+    height:150px;
+    width:200px;
+    background-color:lightgray;
+    border:2px solid black;
+    border-radius:10px;
+    margin-left:12px;
+    margin-top:10px;
+    background-image:url("tea-stall3.jpg");
+    background-size:cover;
+}
+
+.shop3-details{
+    margin-left:20px;
+    margin-top:6px;
+}
+
+/* shop4 */
+.shop4{
+    height:230px;
+    width:230px;
+    background-color:white;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:15px;
+    display:flex;
+    flex-direction: column;
+}
+
+.shop4-pic{
+    height:150px;
+    width:200px;
+    background-color:lightgray;
+    border:2px solid black;
+    border-radius:10px;
+    margin-left:12px;
+    margin-top:10px;
+    background-image:url("tea-stall4.jpg");
+    background-size:cover;
+}
+
+.shop4-details{
+    margin-left:20px;
+    margin-top:6px;
+}
+
+/* shop5 */
+
+.shop5{
+    height:230px;
+    width:230px;
+    background-color:white;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:15px;
+    display:flex;
+    flex-direction: column;
+}
+
+.shop5-pic{
+    height:150px;
+    width:200px;
+    background-color:lightgray;
+    border:2px solid black;
+    border-radius:10px;
+    margin-left:12px;
+    margin-top:10px;
+    background-image:url("tea-stall5.jpg");
+    background-size:cover;
+}
+
+.shop5-details{
+    margin-left:20px;
+    margin-top:6px;
+}
+/* shop6 */
+
+.shop6{
+    height:230px;
+    width:230px;
+    background-color:white;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:15px;
+    display:flex;
+    flex-direction: column;
+}
+
+.shop6-pic{
+    height:150px;
+    width:200px;
+    background-color:lightgray;
+    border:2px solid black;
+    border-radius:10px;
+    margin-left:12px;
+    margin-top:10px;
+    background-image:url("tea-stall6.jpg");
+    background-size:cover;
+
+}
+
+.shop6-details{
+    margin-left:20px;
+    margin-top:6px;
+}
+
+
+/* special teas */
+
+.special-teas{
+    height:300px;
+    background-color: rgb(241, 122, 37);
+    margin:30px 10px 30px 10px;
+    display:relative;
+}
+
+.special-teatext{
+    height:30px;
+    width:100%;
+    padding-left:10px;
+    padding-top:10px;
+    color:white;
+    font-family:'Times New Roman', Times;
+}
+
+.teas{
+    height:200px;
+    width:100%;
+    display:flex;
+}
+
+/* tea1 box */
+
+.tea1{
+    height:230px;
+    width:230px;
+    background-color:white;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:15px;
+    display:flex;
+    flex-direction:column;
+}
+
+.tea-1pic{
+    height:150px;
+    width:200px;
+    background-color:lightgray;
+    border:2px solid black;
+    border-radius:10px;
+    margin-left:12px;
+    margin-top:10px;
+    background-image: url("tandoori-chai.jpg");
+    background-size:cover;
+}
+
+.tea-1det{
+    margin-left:20px;
+    margin-top:6px;
+}
+
+/* tea 2 box */
+.tea2{
+    height:230px;
+    width:230px;
+    background-color:white;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:15px;
+    display:flex;
+    flex-direction:column;
+}
+
+.tea-2pic{
+    height:150px;
+    width:200px;
+    background-color:lightgray;
+    border:2px solid black;
+    border-radius:10px;
+    margin-left:12px;
+    margin-top:10px;
+    background-image:url("black-currant-tea.jpg");
+    background-size:cover;
+}
+
+.tea-2det{
+    margin-left:20px;
+    margin-top:6px;
+}
+
+/* tea 3 */
+.tea3{
+    height:230px;
+    width:230px;
+    background-color:white;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:15px;
+    display:flex;
+    flex-direction:column;
+}
+
+.tea-3pic{
+    height:150px;
+    width:200px;
+    background-color:lightgray;
+    border:2px solid black;
+    border-radius:10px;
+    margin-left:12px;
+    margin-top:10px;
+    background-image:url("lemon-mint-tea.jpg");
+    background-size:cover;
+}
+
+.tea-3det{
+    margin-left:20px;
+    margin-top:6px;
+}
+
+/* tea4 */
+.tea4{
+    height:230px;
+    width:230px;
+    background-color:white;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:15px;
+    display:flex;
+    flex-direction:column;
+}
+
+.tea-4pic{
+    height:150px;
+    width:200px;
+    background-color:lightgray;
+    border:2px solid black;
+    border-radius:10px;
+    margin-left:12px;
+    margin-top:10px;
+    background-image: url("irani-dumtea.jpg");
+    background-size:cover;
+}
+
+.tea-4det{
+    margin-left:20px;
+    margin-top:6px;
+}
+
+/* tea5 */
+.tea5{
+    height:230px;
+    width:230px;
+    background-color:white;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:15px;
+    display:flex;
+    flex-direction:column;
+}
+
+.tea-5pic{
+    height:150px;
+    width:200px;
+    background-color:lightgray;
+    border:2px solid black;
+    border-radius:10px;
+    margin-left:12px;
+    margin-top:10px;
+    background-image:url("Kiwi-Iced-Tea.jpg");
+    background-size:cover;
+}
+
+.tea-5det{
+    margin-left:20px;
+    margin-top:6px;
+}
+
+/* tea6 */
+.tea6{
+    height:230px;
+    width:230px;
+    background-color:white;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:15px;
+    display:flex;
+    flex-direction:column;
+}
+
+.tea-6pic{
+    height:150px;
+    width:200px;
+    background-color:lightgray;
+    border:2px solid black;
+    border-radius:10px;
+    margin-left:12px;
+    margin-top:10px;
+    background-image:url("Masala-Chai.jpg");
+    background-size:cover;
+}
+
+.tea-6det{
+    margin-left:20px;
+    margin-top:6px;
+}
+
+
+.tea1:hover{
+    border:2px solid black;
+    background-color: lightgray;
+}
+
+.tea2:hover{
+    border:2px solid black;
+    background-color: lightgray;
+}
+
+.tea3:hover{
+    border:2px solid black;
+    background-color: lightgray;
+}
+
+.tea4:hover{
+    border:2px solid black;
+    background-color: lightgray;
+}
+
+.tea5:hover{
+    border:2px solid black;
+    background-color: lightgray;
+}
+
+.tea6:hover{
+    border:2px solid black;
+    background-color: lightgray;
+}
+
+
+/* Recommendation with Tea */
+.recomm{
+    height:300px;
+    background-color: rgb(241, 122, 37);
+    margin:30px 10px 30px 10px;
+    display:relative;
+}
+
+.recomm-text{
+    height:30px;
+    width:100%;
+    padding-left:10px;
+    padding-top:10px;
+    color:white;
+    font-family:'Times New Roman', Times;
+}
+
+.snack-box{
+    height:200px;
+    width:100%;
+    display:flex;
+    justify-content: space-evenly;
+}
+
+/* snack1 */
+.snack1{
+    height:230px;
+    width:230px;
+    background-color:white;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:15px;
+    display:flex;
+    flex-direction:column;
+}
+
+.snack1-pic{
+    height:160px;
+    width:200px;
+    background-color:lightgray;
+    border:2px solid black;
+    border-radius:10px;
+    margin-left:12px;
+    margin-top:10px;
+    background-image: url("biscuites.webp");
+    background-size:cover;
+}
+
+.snack1-det{
+    margin-left:20px;
+    margin-top:6px;
+    text-align:center;
+}
+
+/* snack2 */
+
+.snack2{
+    height:230px;
+    width:230px;
+    background-color:white;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:15px;
+    display:flex;
+    flex-direction:column;
+}
+
+.snack2-pic{
+    height:160px;
+    width:200px;
+    background-color:lightgray;
+    border:2px solid black;
+    border-radius:10px;
+    margin-left:12px;
+    margin-top:10px;
+    background-image: url("cake-rusk.jpg");
+    background-size:cover;
+}
+
+.snack2-det{
+    margin-left:20px;
+    margin-top:6px;
+    text-align:center;
+}
+
+/* snakc3 */
+.snack3{
+    height:230px;
+    width:230px;
+    background-color:white;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:15px;
+    display:flex;
+    flex-direction:column;
+}
+
+.snack3-pic{
+    height:160px;
+    width:200px;
+    background-color:lightgray;
+    border:2px solid black;
+    border-radius:10px;
+    margin-left:12px;
+    margin-top:10px;
+    background-image: url("Chai_Samosa.webp");
+    background-size:cover;
+}
+
+.snack3-det{
+    margin-left:20px;
+    margin-top:6px;
+    text-align:center;
+}
+
+/* snack4 */
+
+.snack4{
+    height:230px;
+    width:230px;
+    background-color:white;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:15px;
+    display:flex;
+    flex-direction:column;
+}
+
+.snack4-pic{
+    height:160px;
+    width:200px;
+    background-color:lightgray;
+    border:2px solid black;
+    border-radius:10px;
+    margin-left:12px;
+    margin-top:10px;
+    background-image: url("paneer.jpg");
+    background-size:cover;
+}
+
+.snack4-det{
+    margin-left:20px;
+    margin-top:6px;
+    text-align:center;
+}
+
+/* snack5 */
+.snack5{
+    height:230px;
+    width:230px;
+    background-color:white;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:15px;
+    display:flex;
+    flex-direction:column;
+}
+
+.snack5-pic{
+    height:160px;
+    width:200px;
+    background-color:lightgray;
+    border:2px solid black;
+    border-radius:10px;
+    margin-left:12px;
+    margin-top:10px;
+    background-image: url("namkeen1.jpg");
+    background-size:cover;
+}
+
+.snack5-det{
+    margin-left:20px;
+    margin-top:6px;
+    text-align:center;
+}
+
+/* snack6 */
+
+.snack6{
+    height:230px;
+    width:230px;
+    background-color:white;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:15px;
+    display:flex;
+    flex-direction:column;
+}
+
+.snack6-pic{
+    height:160px;
+    width:200px;
+    background-color:lightgray;
+    border:2px solid black;
+    border-radius:10px;
+    margin-left:12px;
+    margin-top:10px;
+    background-image: url("sandwich.png");
+    background-size:cover;
+}
+
+.snack6-det{
+    margin-left:20px;
+    margin-top:6px;
+    text-align:center;
+}
+
+.snack1:hover{
+    border:2px solid black;
+    background-color: lightgray;
+}
+
+.snack2:hover{
+    border:2px solid black;
+    background-color: lightgray;
+}
+
+.snack3:hover{
+    border:2px solid black;
+    background-color: lightgray;
+}
+
+.snack4:hover{
+    border:2px solid black;
+    background-color: lightgray;
+}
+
+.snack5:hover{
+    border:2px solid black;
+    background-color: lightgray;
+}
+
+.snack6:hover{
+    border:2px solid black;
+    background-color: lightgray;
+}
+/*Famous tea seller*/
+.famous-seller{
+    height:300px;
+    background-color: rgb(241, 122, 37);
+    margin:30px 10px 30px 10px;
+    display:relative;
+}
+
+.seller-text{
+    height:30px;
+    width:100%;
+    padding-left:10px;
+    padding-top:10px;
+    color:white;
+    font-family:'Times New Roman', Times;
+}
+
+.sellers{
+    height:200px;
+    width:100%;
+    display:flex;
+    justify-content: space-evenly;
+}
+
+/* seller1 */
+
+.seller1{
+    height:230px;
+    width:230px;
+    background-color:white;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:15px;
+    display:flex;
+    flex-direction:column;
+}
+
+.seller1-pic{
+    height:180px;
+    width:200px;
+    background-color:lightgray;
+    border:2px solid black;
+    border-radius:10px;
+    margin-left:12px;
+    margin-top:10px;
+    background-image: url("dolly-chai.PNG");
+    background-size:cover;
+}
+
+.seller1-det{
+    margin-left:20px;
+    margin-top:6px;
+    text-align:center;
+}
+
+/* seller2 */
+
+.seller2{
+    height:230px;
+    width:230px;
+    background-color:white;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:15px;
+    display:flex;
+    flex-direction:column;
+}
+
+.seller2-pic{
+    height:180px;
+    width:200px;
+    background-color:lightgray;
+    border:2px solid black;
+    border-radius:10px;
+    margin-left:12px;
+    margin-top:10px;
+    background-image: url("Btech-Chaiwali1.jpg");
+    background-size:cover;
+}
+
+.seller2-det{
+    margin-left:20px;
+    margin-top:6px;
+    text-align:center;
+}
+
+/* seller3 */
+
+.seller3{
+    height:230px;
+    width:230px;
+    background-color:white;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:15px;
+    display:flex;
+    flex-direction:column;
+}
+
+.seller3-pic{
+    height:180px;
+    width:200px;
+    background-color:lightgray;
+    border:2px solid black;
+    border-radius:10px;
+    margin-left:12px;
+    margin-top:10px;
+    background-image: url("MBA-chaiwala1.jpg");
+    background-size:cover;
+}
+
+.seller3-det{
+    margin-left:20px;
+    margin-top:6px;
+    text-align:center;
+}
+
+/* seller 4 */
+
+.seller4{
+    height:230px;
+    width:230px;
+    background-color:white;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:15px;
+    display:flex;
+    flex-direction:column;
+}
+
+.seller4-pic{
+    height:180px;
+    width:200px;
+    background-color:lightgray;
+    border:2px solid black;
+    border-radius:10px;
+    margin-left:12px;
+    margin-top:10px;
+    background-image: url("rapper-chaiwala.jpg");
+    background-size:cover;
+}
+
+.seller4-det{
+    margin-left:20px;
+    margin-top:6px;
+    text-align:center;
+}
+
+/* seller 5 */
+.seller5{
+    height:230px;
+    width:230px;
+    background-color:white;
+    border:2px solid transparent;
+    border-radius:10px;
+    margin-left:15px;
+    display:flex;
+    flex-direction:column;
+}
+
+.seller5-pic{
+    height:180px;
+    width:200px;
+    background-color:lightgray;
+    border:2px solid black;
+    border-radius:10px;
+    margin-left:12px;
+    margin-top:10px;
+    background-image: url("btech-chai-wala.avif");
+    background-size:cover;
+}
+
+.seller5-det{
+    margin-left:20px;
+    margin-top:6px;
+    text-align:center;
+}
+
+.seller1:hover{
+    border:2px solid black;
+    background-color: lightgray;
+}
+
+.seller2:hover{
+    border:2px solid black;
+    background-color: lightgray;
+}
+
+.seller3:hover{
+    border:2px solid black;
+    background-color: lightgray;
+}
+
+.seller4:hover{
+    border:2px solid black;
+    background-color: lightgray;
+}
+
+.seller5:hover{
+    border:2px solid black;
+    background-color: lightgray;
+}
+
+/* footer */
+
+.footer{
+    height:250px;
+    width:100%;
+    background-color:rgb(23, 22, 28);
+    padding-top:20px;
+    display:flex;
+    justify-content:space-evenly;
+}
+
+.about-footer{
+    height:100px;
+    width:200px;
+    
+    color:white;
+    text-align: center;
+    margin-left:20px;
+}
+
+#text-footer1{
+    color:#CCCCCC;
+    font-size:0.85rem;
+    font-style:arial;
+    margin-top:10px;
+}
+
+#contact{
+    color:#CCCCCC;
+    font-size:0.85rem;
+    text-decoration:none;
+}
+
+.help-footer{
+    height:100px;
+    width:200px;
+    
+    color:white;
+    text-align: center;
+    margin-left:20px;
+}
+
+.consumer-footer{
+    height:100px;
+    width:200px;
+    
+    color:white;
+    text-align: center;
+    margin-left:20px;
+}
+
+.social-footer{
+    height:100px;
+    width:200px;
+    
+    color:white;
+    text-align: center;
+    margin-left:20px;
+}

@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChaiHoJaye</title>
+    <link rel="stylesheet" href="chaiproject.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <!-- Nav logo -->
+            <div class="nav-logo border">
+            </div>
+            
+            <!-- Nav Home Button -->
+            <div class="nav-home border">
+                <div class="add-icon">
+                    <a href="#" target="_blank"><h4><i class="material-icons">&#xe88a;</i></h4></a>
+                </div>
+            </div>
+
+            <!-- Nav address -->
+            <div class="nav-address border">
+                <p id="text-first">Deliver to Delhi-110026</p>
+                <div class="add-loc">
+                    <p id="text-sec"><i class="fa-solid fa-location-dot"></i> Update location</p>                    
+                </div>
+            </div>
+            
+            <!-- Nav Search -->
+            <div class="nav-search border">
+                <select class="search-select">
+                    <option>All</option>
+                    <option>Kulhad Tea</option>
+                    <option>Dum Tea</option>
+                    <option>Masala Tea</option>
+                    <option>Waghbakri Tea</option>
+                    <option>Mint Tea</option>
+                    <option>Green Tea</option>
+                    <option>Tandoori Chai</option>
+                    <option>Lemon Grass Tea</option>
+                    <option>Ginger Tea</option>
+                    <option>Good Morning Tea</option>
+                    <option>Cardomom Tea</option>
+                    <option>Cinnamon Tea</option>
+                    <option>Lemon Mint Iced Tea</option>
+                    <option>Peach Ice Tea</option>
+                    <option>Strawberry Iced Tea</option>
+                    <option>BlackCurrent Iced Tea</option>
+                    <option>Kiwi Crush Ice Tea</option>
+                    <option>Apple Iced Tea</option>
+                    <option>Lychee Iced Tea</option>
+                    <option>Guava Iced Tea</option>
+                    <option>Blue Iced Tea</option>
+                    <option>Vanilla Ice Cream Tea</option>
+                    <option>Organic CTC Tea</option>
+                    <option>Pure Darjeeling Tea</option>
+                    <option>Organic Darjeeling Tea</option>
+                    <option>Organic Green Tea</option>
+                </select>
+                <input placeholder="Search ChaiHojaye.in" class="input">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <!-- Nav login -->
+            <div class="nav-login border">
+                <p id="login">Hello,Sign In</p>
+                <div id="sign-in">
+                    <button id="login-button">Sign In</button>
+                </div>
+            </div>
+
+            <!-- Nav Seller -->
+            <div class="nav-seller ">
+                <div class="seller-text">
+                    <button id="seller-button"><a href="registration.html" class="seller-reg"><h4>Become A Seller <i class="fa-solid fa-store"></i></h4></a></button>
+                </div>
+            </div>
+
+            <!-- Nav Flag -->
+            <div class="nav-flag">
+                <div class="flag">
+                    
+                </div>
+            </div>
+
+            <!-- Nav Language -->
+            <div class="nav-lang">
+                <div class="lang-choose">
+                    <select class="lang-select">
+                        <option><h4>English</h4></option>
+                        <option>Hindi</option>
+                        <option>தமிழ்</option>
+                        <option>తెలుగు</option>
+                        <option>ಕನ್ನಡ</option>
+                        <option>മലയാളം</option>
+                        <option>বাংলা</option>
+                        <option>मराठी</option>
+                    </select>
+                </div>
+            </div>
+            
+            <!-- Nav Cart  -->
+            <div class="nav-cart border">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <div class="cart-text">
+                    <h4>Add To Cart</h4>
+                </div>
+            </div>
+
+            <!-- Nav tea-->
+            <div class="nav-user">
+                <div class="user border">
+                </div>
+            </div>
+
+        </div>
+    </header>
+    <div class="nav-2">
+        <div class="home border">
+            <a href="#" id="home1">Home</a>
+        </div>
+
+        <div class="about border">
+            <a href="#" id="about1">About</a>
+        </div>
+
+        <div class="customer border">
+            <a href="#" id="care">Customer Care</a>
+        </div>
+
+        <div class="deal border">
+            <a href="#" id="todays-deal">Today's Deal</a>
+        </div>
+
+        <div class="nearby border">
+            <a href="#" id="tea-stall">Nearby Tea Stall</a>
+        </div>
+
+        <div class="snacks border">
+            <a href="#" id="snack1">Snacks</a>
+        </div>
+
+        <div class="top-seller border">
+            <a href="#" id="top-rated">Recommended Tea Seller</a>
+        </div>
+
+
+    </div>
+    <div class="slideshow">
+        <!-- box1 -->
+        <div class="new-offer">
+            <div class="offer-text border">
+                <h4 style="text-align:center; font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif">New Offer On Special Tea</h4>
+            </div>
+            <div class="offer-pic border">
+            </div>
+            <div class="check1">
+                <button id="checknow"><h4>Check Now!!</h4></button>
+            </div>
+        </div>
+
+        <!-- box 2 -->
+        <div class="nearby-stalls"> 
+            <div class="stalls-text">
+                <h4 style="text-align:center; font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">Nearby Tea Stalls</h4>
+            </div>
+            <div class="stalls-pic">
+
+            </div>
+            <div class="check1">
+                <button id="checknow"><h4>Check Now!!</h4></button>
+            </div>
+        </div>
+
+        <!-- box 3 -->
+        <div class="new-flavour">
+            <div class="flavour-text">
+                <h4 style="text-align:center; font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif">New Flavour Of Tea Available</h4>
+            </div>
+
+            <div class="flavour-pic">
+
+            </div>
+
+            <div class="check1">
+                <button id="checknow"><h4>Check Now!!</h4></button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="main-site">
+        <div class="nearby-shop">
+            <div class="shop-text">
+                <h3 style="text-align:center; color:white; font-family:'Times New Roman', Times, serif">NearBy Tea Stalls</h3> 
+            </div>
+
+            <div class="shops">
+                <div class="shop1">
+                    <div class="shop1-pic">
+
+                    </div>
+                    
+                    <div class="shop1-details">
+                        <button>Call Now <i class="fa-solid fa-phone"></i></button>
+                        <br>
+                        <small style="font-family: 'Times New Roman', Times, serif;"><b>Nagori Tea Point</b></small>
+                        <br>
+                        <button>View Location <i class="fa-solid fa-location-dot"></i></button>
+                    </div>
+                </div>
+
+                <div class="shop2">
+                    <div class="shop2-pic">
+
+                    </div>
+
+                    <div class="shop2-details">
+                        <button>Call Now <i class="fa-solid fa-phone"></i></button>
+                        <br>
+                        <small style="font-family: 'Times New Roman', Times, serif;"><b>Irani Dum Tea</b></small>
+                        <br>
+                        <button>View Location <i class="fa-solid fa-location-dot"></i></button>
+                    </div>
+                </div>
+
+                <div class="shop3">
+                    <div class="shop3-pic">
+                        
+                    </div>
+
+                    <div class="shop2-details">
+                        <button>Call Now <i class="fa-solid fa-phone"></i></button>
+                        <br>
+                        <small style="font-family: 'Times New Roman', Times, serif;"><b>Sharwan Tea Stall</b></small>
+                        <br>
+                        <button>View Location <i class="fa-solid fa-location-dot"></i></button>
+                    </div>
+                </div>
+
+                <div class="shop4">
+                    <div class="shop4-pic">
+
+                    </div>
+
+                    <div class="shop4-details">
+                        <button>Call Now <i class="fa-solid fa-phone"></i></button>
+                        <br>
+                        <small style="font-family: 'Times New Roman', Times, serif;"><b>Refreshment Tea Stall</b></small>
+                        <br>
+                        <button>View Location <i class="fa-solid fa-location-dot"></i></button>
+                    </div>
+                </div>
+
+                <div class="shop5">
+                    <div class="shop5-pic">
+
+                    </div>
+
+                    <div class="shop5-details">
+                        <button>Call Now <i class="fa-solid fa-phone"></i></button>
+                        <br>
+                        <small style="font-family: 'Times New Roman', Times, serif;"><b>Cafe Coffee Day</b></small>
+                        <br>
+                        <button>View Location <i class="fa-solid fa-location-dot"></i></button>
+                    </div>
+                </div>
+
+                <div class="shop6">
+                    <div class="shop6-pic">
+
+                    </div>
+
+                    
+                    <div class="shop6-details">
+                        <button>Call Now <i class="fa-solid fa-phone"></i></button>
+                        <br>
+                        <small style="font-family: 'Times New Roman', Times, serif;"><b>Tea Villa Cafe</b></small>
+                        <br>
+                        <button>View Location <i class="fa-solid fa-location-dot"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="special-teas">
+            <div class="special-teatext">
+                <h3 style="text-align:center; color:white; font-family:'Times New Roman', Times, serif">Special Tea Available</h3> 
+            </div>
+
+            <div class="teas">
+                <!-- tea 1 -->
+                <div class="tea1">
+                    <div class="tea-1pic">
+
+                    </div>
+
+                    <div class="tea-1det">
+                        <button>Call Now <i class="fa-solid fa-phone"></i></button>
+                        <br>
+                        <small style="font-family: 'Times New Roman', Times, serif;"><b>Tandoori Chai</b></small>
+                        <br>
+                        <label id="tea1-avail">
+                            <select class="shop-tea">
+                                <option>Available in</option>
+                                <option>Irani dum Tea</option>
+                                <option>Nagori Tea Point</option>
+                                <option>Cafe Coffee Day</option>
+                                <option>Tea Villa</option>
+                                <option>B.Tech Chai Wallah</option>
+                                <option>MBA Chai Wallah</option>
+                                <option>Dolly Chai Wala</option>
+                                <option>Chhotu chai wala</option>
+                                <option>Tea Point Junction</option>
+                                <option>Chai Bethak</option>
+                            </select>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- tea 2 -->
+                <div class="tea2">
+                    <div class="tea-2pic">
+
+                    </div>
+                    
+                    <div class="tea-2det">
+                        <button>Call Now <i class="fa-solid fa-phone"></i></button>
+                        <br>
+                        <small style="font-family: 'Times New Roman', Times, serif;"><b>Black Currant Iced Tea</b></small>
+                        <br>
+                        <label id="tea2-avail">
+                            <select class="shop-tea">
+                                <option>Available in</option>
+                                <option>Cafe Coffee Day</option>
+                                <option>Tea Villa</option>
+                                <option>Tea Point Junction</option>
+                                <option>Chai Bethak</option>
+                                <option>Teasta</option>
+                                <option>San-chai Boutique</option>
+                            </select>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- tea 3 -->
+                 <div class="tea3">
+                    <div class="tea-3pic">
+
+                    </div>
+                    <div class="tea-3det">
+                        <button>Call Now <i class="fa-solid fa-phone"></i></button>
+                        <br>
+                        <small style="font-family: 'Times New Roman', Times, serif;"><b>Lemon Mint Iced Tea</b></small>
+                        <br>
+                        <label id="tea3-avail">
+                            <select class="shop-tea">
+                                <option>Available in</option>
+                                <option>Cafe Coffee Day</option>
+                                <option>Tea Villa</option>
+                                <option>B.Tech Chai Wallah</option>
+                                <option>MBA Chai Wallah</option>
+                                <option>Tea Point Junction</option>
+                                <option>Chai Bethak</option>
+                                <option>Teasta</option>
+                                <option>San-chai Boutique</option>
+                            </select>
+                        </label>
+                    </div>
+                 </div>
+
+                 <!-- tea4 -->
+                <div class="tea4">
+                    <div class="tea-4pic">
+
+                    </div>
+
+                    <div class="tea-4det">
+                        <button>Call Now <i class="fa-solid fa-phone"></i></button>
+                        <br>
+                        <small style="font-family: 'Times New Roman', Times, serif;"><b>Irani Special Dum Tea</b></small>
+                        <br>
+                        <label id="tea-4avail">
+                            <select class="shop-tea">
+                                <option>Available in</option>
+                                <option>Irani dum Tea</option>
+                            </select>
+                        </label>    
+                    </div>
+                </div>
+
+                <!-- tea5 -->
+                <div class="tea5">
+                    <div class="tea-5pic">
+
+                    </div>
+
+                    <div class="tea-5det">
+                        <button>Call Now <i class="fa-solid fa-phone"></i></button>
+                        <br>
+                        <small style="font-family: 'Times New Roman', Times, serif;"><b>Kiwi Crush Iced Tea</b></small>
+                        <br>
+                        <label id="tea5-avail">
+                            <select class="shop-tea">
+                                <option>Available in</option>
+                                <option>Cafe Coffee Day</option>
+                                <option>Tea Villa</option>
+                                <option>B.Tech Chai Wallah</option>
+                                <option>MBA Chai Wallah</option>
+                                <option>Tea Point Junction</option>
+                                <option>Chai Bethak</option>
+                            </select>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- tea6 -->
+                <div class="tea6">
+                    <div class="tea-6pic">
+
+                    </div>
+
+                    <div class="tea-6det">
+                        <button>Call Now <i class="fa-solid fa-phone"></i></button>
+                        <br>
+                        <small style="font-family: 'Times New Roman', Times, serif;"><b>Masala Chai</b></small>
+                        <br>
+                        <label id="tea1-avail">
+                            <select class="shop-tea">
+                                <option>Available in</option>
+                                <option>Irani dum Tea</option>
+                                <option>Nagori Tea Point</option>
+                                <option>Cafe Coffee Day</option>
+                                <option>Tea Villa</option>
+                                <option>B.Tech Chai Wallah</option>
+                                <option>MBA Chai Wallah</option>
+                                <option>Dolly Chai Wala</option>
+                                <option>Chhotu chai wala</option>
+                                <option>Tea Point Junction</option>
+                                <option>Chai Bethak</option>
+                            </select>
+                        </label> 
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="recomm">
+            <div class="recomm-text">
+                <h3 style="text-align:center; color:white; font-family:'Times New Roman', Times, serif">Recommendation with Tea</h3>
+            </div>
+
+            <div class="snack-box">
+                <div class="snack1">
+                    <div class="snack1-pic">
+
+                    </div>
+
+                    <div class="snack1-det">
+                        <small style="font-family: 'Times New Roman', Times, serif;"><b>Biscuites</b></small>
+                        <button>Order Now!</button>
+                        
+                    </div>
+                </div>
+
+                <div class="snack2">
+                    <div class="snack2-pic">
+
+                    </div>
+
+                    <div class="snack2-det">
+                        <small style="font-family: 'Times New Roman', Times, serif;"><b>Cake Rusks</b></small>
+                        <button>Order Now!</button>
+                        
+                    </div>
+                </div>
+
+                <div class="snack3">
+                    <div class="snack3-pic">
+
+                    </div>
+
+                    <div class="snack3-det">
+                        <small style="font-family: 'Times New Roman', Times, serif;"><b>Samosa</b></small>
+                        <button>Order Now!</button>
+                        
+                    </div>
+                </div>
+
+                <div class="snack4">
+                    <div class="snack4-pic">
+
+                    </div>
+
+                    <div class="snack4-det">
+                        <small style="font-family: 'Times New Roman', Times, serif;"><b>Paneer Fritters</b></small>
+                        <button>Order Now!</button>
+                        
+                    </div>
+                </div>
+
+                <div class="snack5">
+                    <div class="snack5-pic">
+
+                    </div>
+
+                    <div class="snack5-det">
+                        <small style="font-family: 'Times New Roman', Times, serif;"><b>Namkeen with nuts</b></small>
+                        <button>Order Now!</button>
+                        
+                    </div>
+                </div>
+
+                <div class="snack6">
+                    <div class="snack6-pic">
+
+                    </div>
+
+                    <div class="snack6-det">
+                        <small style="font-family: 'Times New Roman', Times, serif;"><b>Grilled Sandwiches</b></small>
+                        <button>Order Now!</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="famous-seller">
+            <div class="seller-text">
+                <h3 style="text-align:center; color:white; font-family:'Times New Roman', Times, serif">Famous Tea Seller In India</h3>
+            </div>
+
+            <div class="sellers">
+                <div class="seller1">
+                    <div class="seller1-pic">
+
+                    </div>
+                    <div class="seller1-det">
+                        <small style="font-family: 'Times New Roman', Times, serif;"><b><mark>Dolly Chai Wala</mark> </b></small>
+                        <a href="https://wikibio.in/dolly-chaiwala/" class="know-more"><button>Know More...</button></a>
+                    </div>
+                </div>
+
+                <div class="seller2">
+                    <div class="seller2-pic">
+
+                    </div>
+
+                    <div class="seller2-det">
+                        <small style="font-family: 'Times New Roman', Times, serif;"><b><mark>B.Tech Chai Wali</mark></b></small>
+                        <a href="https://www.hindustantimes.com/trending/btech-chaiwali-student-fulfills-dream-of-having-a-start-up-inspires-netizens-101665734440660.html" class="know-more"><button>Know More...</button></a>
+                    </div>
+                </div>
+
+                <div class="seller3">
+                    <div class="seller3-pic">
+
+                    </div>
+                    
+                    <div class="seller3-det">
+                        <small style="font-family: 'Times New Roman', Times, serif;"><b><mark>MBA chai wala</mark></b></small>
+                        <a href="https://wikibio.in/prafull-billore/" class="know-more"><button>Know More...</button></a>
+                    </div>
+                </div>
+
+                <div class="seller4">
+                    <div class="seller4-pic">
+
+                    </div>
+                    
+                    <div class="seller4-det">
+                        <small style="font-family: 'Times New Roman', Times, serif;"><b><mark>Rapper Chai Wala</mark></b></small>
+                        <a href="https://www.instagram.com/therapperschaiwala/" class="know-more"><button>Know More...</button></a>
+                    </div>
+                </div>
+
+                <div class="seller5">
+                    <div class="seller5-pic">
+
+                    </div>
+                    
+                    <div class="seller5-det">
+                        <small style="font-family: 'Times New Roman', Times, serif;"><b><mark>B.Tech Chai Wala</mark></b></small>
+                        <a href="https://hindi.news18.com/news/bihar/darbhanga-btech-chaiwala-shop-in-darbhanga-is-run-by-civil-engineer-anurag-ranjan-read-full-story-nodark-4590429.html" class="know-more"><button>Know More...</button></a>
+                    </div>
+                </div>
+
+                
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="footer">
+            <div class="about-footer">
+                <p id="text-footer1"><b>About</b></p>
+                <br>
+                <p id="text-footer1">Owner:-Himanshu</p>
+                <a href="https://www.instagram.com/himxnshu._07?igsh=a2Fjc21sOXBrNWdt" id="contact">Contact Us</a>
+                <p id="text-footer1">Information..</p>
+                <p id="text-footer1">+91-9871382977</p>
+                <p id="text-footer1">himanshu.sunariya24@gmail.com</p>
+                <a href="https://www.linkedin.com/in/himanshu-sunariya-55751831b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" id="contact"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                
+            </div>
+
+            <div class="help-footer">
+                <p id="text-footer1"><b>Help</b></p>
+                <br>
+                <p id="text-footer1">Payments/Online Transactions</p>
+                <p id="text-footer1">Cancellation</p>
+                <p id="text-footer1">Returns</p>
+                <p id="text-footer1">FAQ</p>
+                <p id="text-footer1">Report Infringement</p>
+            </div>
+
+            <div class="social-footer">
+                <p id="text-footer1"><b>Social</b></p>
+                <br>
+                <p id="text-footer1"><i class="fa-brands fa-facebook"></i> FaceBook </p>
+                <a href="https://www.instagram.com/himxnshu._07?igsh=a2Fjc21sOXBrNWdt" id="contact"><i class="fa-brands fa-instagram"></i> Instagram</a>
+                <p id="text-footer1"><i class="fa-brands fa-whatsapp"></i> Whatsapp</p>
+                <a href="https://www.linkedin.com/in/himanshu-sunariya-55751831b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" id="contact"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                <p id="text-footer1"><i class="fa-solid fa-envelope"></i> himanshu.sunariya24@gmail.com</p>
+            </div>
+           
+            <div class="consumer-footer">
+                <p id="text-footer1"><b>Consumer Policy</b></p>
+                <br>
+                <p id="text-footer1">Terms Of Use</p>
+                <p id="text-footer1">Security</p>
+                <p id="text-footer1">Privacy</p>
+                <p id="text-footer1">Complaint</p>
+            </div>
+        </div>
+            
+    </footer>
+</body>
+</html>
